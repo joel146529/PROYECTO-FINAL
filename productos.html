@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Productos | R&A Beauty</title>
+    <link rel="stylesheet" href="estilos.css">
+
+   
+    
+
+    
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <div class="logo">
+            <h1>FarmaVida</h1>
+            <p>Tu Farmacia digital</p>
+        </div>
+
+        <nav>
+
+            <ul class="menu">
+
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li>
+                    <a href="productos.html" class="activo">
+                        Productos
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    
+
+    <section class="banner">
+
+        <div class="banner-contenido">
+
+            <span>Catálogo </span>
+
+            <h2>Medicameto y Belleza a tu Dispocision  </h2>
+
+            <p>
+                Descuble todo tipo de maquillaje y medisinas al mejor precio .
+            </p>
+
+            <a href="#catalogo">Explorar productos</a>
+
+        </div>
+
+    </section>
+
+    <!-- BUSCADOR Y FILTROS -->
+
+    <section class="herramientas" id="catalogo">
+
+        <h2>Nuestro catálogo</h2>
+
+        <p>
+            Busca un producto o selecciona una categoría.
+        </p>
+
+        <input
+            type="search"
+            id="buscador"
+            class="buscador"
+            placeholder="Buscar labial, champú, base, sérum..."
+            oninput="buscarProductos()">
+
+        <div class="filtros">
+
+            <button
+                type="button"
+                class="seleccionado"
+                onclick="filtrarCategoria('todas', this)">
+                Todas
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('maquillaje', this)">
+                Maquillaje
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('piel', this)">
+                Cuidado de la piel
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('cabello', this)">
+                Cuidado del cabello
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('labios', this)">
+                Labios
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('ojos', this)">
+                Ojos
+            </button>
+
+            <button
+                type="button"
+                onclick="filtrarCategoria('rostro', this)">
+                Rostro
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <main id="contenedor-productos"></main>
+
+    
+
+    <button type="button" class="boton-carrito-flotante" onclick="abrirCarrito()" aria-label="Abrir carrito">
+        🛒
+        <span id="contadorCarrito">0</span>
+    </button>
+
+    
+
+    <div id="fondoCarrito" class="fondo-carrito" onclick="cerrarCarrito()"></div>
+
+    
+
+    <aside id="carritoLateral" class="carrito-lateral">
+
+        <div class="carrito-encabezado">
+            <h2>🛒 Mi carrito</h2>
+            <button type="button" class="cerrar-carrito" onclick="cerrarCarrito()" aria-label="Cerrar carrito">×</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div class="resumen-carrito">
+            <p>Productos: <strong id="cantidadCarrito">0</strong></p>
+            <p class="total">Total: <strong id="totalCarrito">$0.00</strong></p>
+
+            <button type="button" class="boton-factura" onclick="irFactura()">
+                Realizar factura
+            </button>
+
+            <button type="button" class="boton-vaciar" onclick="vaciarCarrito()">
+                Vaciar carrito
+            </button>
+        </div>
+
+    </aside>
+
+    <div class="mensaje" id="mensaje"></div>
+
+   
+
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+            <div>
+
+                <h2>R&amp;A BEAUTY</h2>
+
+                <p>
+                    Maquillaje y cuidado personal para expresar
+                    tu mejor versión.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Enlaces</h3>
+
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="productos.html">Productos</a>
+
+            </div>
+
+            <div>
+
+                <h3>Contáctanos</h3>
+
+                <p>📍 Quito, Ecuador</p>
+                <p>📞 099 999 9999</p>
+                <p>✉ contacto@rabeauty.com</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+
+            <p>
+                &copy; 2026 R&amp;A Beauty.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
